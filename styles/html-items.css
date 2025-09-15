@@ -1,0 +1,73 @@
+.items {
+    margin: 30px auto;
+}
+
+.inputs {
+    font-size: 20px;
+    font-family: Arial;
+    margin-top: 12px;
+    margin-left: 25px;
+}
+
+.inputs input {
+    cursor: pointer;
+ }
+
+.quest {
+    padding: 20px;
+    width: 30%;
+    background-color: whitesmoke;
+    margin: 0 auto;
+}
+
+.quest button {
+    border: none;
+    background-color: var(--background-color);
+    color: white;
+    width: 90%;
+    padding: 7px;
+    margin: auto;
+    margin-top: 20px;
+    display: block;
+    font-size: 18px;
+}
+
+.quest button a {
+    color: white;
+}
+
+#finish-now {
+    border: none;
+    background-color: var(--header-color);
+    color: white;
+    width: 30%;
+    padding: 7px;
+    margin: auto;
+    margin-top: 20px;
+    display: block;
+    font-size: 18px;
+}
+
+#items-number {
+    display: flex;
+    column-gap: 12px;
+    margin-left: 20px;
+}
+
+#items-number div {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background-color: whitesmoke;
+}
+
+#items-number div p {
+    text-align: center;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+
+
+
+

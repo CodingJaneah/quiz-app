@@ -1,0 +1,32 @@
+.contents {
+    display: flex;
+    justify-content: center;
+    column-gap: 20px;
+    row-gap: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.contents div {
+    width: 25%;
+    height: 200px;
+    background-color: whitesmoke;
+}
+
+.contents div, .contents > div > p {
+    border-top-right-radius: 20px;
+    border-top-left-radius: 20px;
+}
+
+.contents > div > p {
+    background-color: var(--background-color);
+    padding: 12px;
+    color: white;
+    text-align: center;
+}
+
+img {
+    background-color: light-gray;   
+}
+
+
